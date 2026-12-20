@@ -1,19 +1,24 @@
-# Otel Yönetim Sistemi (C++) Created in 2023
+# Otel Yönetim Sistemi
 
+Oda, müşteri ve rezervasyon işlemlerini yöneten C++ konsol uygulaması. 2023 yılında nesne yönelimli tasarım üzerine geliştirdim.
 
-Bu proje, C++ dili kullanılarak geliştirilmiş **ilk nesne yönelimli (OOP) projelerden biri** olarak hazırlanmıştır.  
-Amaç; sınıf (class), nesne (object), kapsülleme (encapsulation) ve dosya işlemleri gibi temel C++ kavramlarını
-uygulamalı olarak öğrenmek ve pekiştirmektir.
+## Kapsam
 
-Program basit bir **otel yönetim sistemi** mantığıyla çalışır.  
-Odalar, müşteriler ve işlemler sınıflar üzerinden yönetilir; bilgiler `.dat` dosyaları kullanılarak saklanır.
+- **Yönetim:** Oda envanteri ve müşteri kayıtları ayrı bir yönetici ekranından yürütülür.
+- **Rezervasyon:** Beş oda tipi, oda numarası ve müşteri bilgisiyle eşleştirilir.
+- **Kalıcılık:** Kayıtlar, oda tipine göre ayrılmış veri dosyalarında saklanır.
 
-## Projede Kullanılan Temel Kavramlar
-- Nesne Yönelimli Programlama (Class / Object)
-- Constructor & Destructor
-- Dosya okuma / yazma (`fstream`)
-- Menü tabanlı konsol uygulaması
-- Modüler kod yapısı (header + source dosyaları)
+## Tasarım
 
+Müşteri, otel ve yönetici sınıfları bir kalıtım hiyerarşisi oluşturur. Veriler kapsülleme ile korunur; işlev ve operatör aşırı yükleme, `friend` işlevler ve nesne bileşimi birlikte kullanılır.
 
-// repo cleanup
+## Kurulum
+
+```bash
+g++ -std=c++17 main.cpp hotel.cpp -o otel
+./otel
+```
+
+## Teknolojiler
+
+`C++` `OOP` `STL` `fstream`
